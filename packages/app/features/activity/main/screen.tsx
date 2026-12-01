@@ -16,7 +16,7 @@ export function ActivityScreen() {
   const activityTabs = useMemo(() => [
     { label: t('activity.events'), value: 'tab1', component: ActivityList },
     { label: t('activity.unclaimed'), value: 'tab2', component: Unclaimed },
-  ], [])
+  ], [t])
 
   /** 切换回调事件 tab */
   const handleTabChange = useCallback((value: string) => {

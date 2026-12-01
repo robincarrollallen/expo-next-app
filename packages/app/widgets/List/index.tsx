@@ -8,6 +8,7 @@ import { LoadMoreType, LOAD_MORE_STATUS } from 'app/enums'
 import { useSafeArea } from 'app/provider/safe-area/use-safe-area'
 import { forwardRef, memo, useCallback, useImperativeHandle, useRef, useState } from 'react'
 import BigList, { BigListProps } from 'react-native-big-list'
+import { useTranslation } from 'react-i18next'
 
 type ListProps<T> = Omit<BigListProps<T>, 'renderHeader' | 'renderFooter' | 'onRefresh' > & {
   emptyText?: string
@@ -47,6 +48,7 @@ export const List = forwardRef<BigList<any>, ListProps<any>>(({
   const pullToRefreshRef = useRef<WebPullToRefreshRef>(null)
   const [scrollOffset, setScrollOffset] = useState(0)
   const rem = useRem()
+  const { t } = useTranslation()
 
   /** 滚动事件 */
   const onScrollHandler = useCallback((event: any) => {
@@ -101,9 +103,9 @@ export const List = forwardRef<BigList<any>, ListProps<any>>(({
         loadingMore === LOAD_MORE_STATUS.LOADING
         ? () => <Spinner size="small" color="$color"/>
         : loadingMore === LOAD_MORE_STATUS.NO_MORE
-        ? () => <Text py={rem(5)} width="100%" text="center">没有更多了</Text>
+        ? () => <Text py={rem(5)} width="100%" text="center">{t('list.noMore')}</Text>
         : () => loadingMore === LOAD_MORE_STATUS.MORE && data.length > 0
-        ? <Text py={rem(5)} width="100%" text="center">加载更多</Text>
+        ? <Text py={rem(5)} width="100%" text="center">{t('list.loadMore')}</Text>
         : <Text />
       }
       {...(data && data.length > 0 && !refreshing && loadingMore === LOAD_MORE_STATUS.MORE ? { onEndReached } : {})}
@@ -115,7 +117,7 @@ export const List = forwardRef<BigList<any>, ListProps<any>>(({
   const EmptyComponent = memo(() => (
     <YStack flex={1} items="center" pb={footerHeight as number || 0} pt="25%">
       <SvgXml xml={emptyIcon} color={emptyIconColor} />
-      <Text color="$textWeakest">{emptyText || 'No Record'}</Text>
+      <Text color="$textWeakest">{emptyText || t('list.noRecord')}</Text>
     </YStack>
   ))
 

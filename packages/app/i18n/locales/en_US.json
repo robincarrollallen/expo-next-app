@@ -18,5 +18,16 @@
     "ADVENTURE": "Adventure",
     "THREE_D": "3D",
     "POPULAR": "Popular"
-  }
+  },
+  "list": {
+    "noMore": "No more",
+    "loadMore": "Load more",
+    "noRecord": "No Record"
+  },
+  "activity": {
+    "title": "Activity",
+    "events": "Events",
+    "unclaimed": "Unclaimed"
+  },
+  "deposit": "Deposit"
 }

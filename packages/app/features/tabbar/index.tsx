@@ -147,7 +147,7 @@ export const CustomTabBar = memo(() => {
 
 const routes = [
   { name: '/home', label: 'home', icon: SVG.tabbar_home_25, activeIcon: SVG.tabbar_home_active_25 },
-  { name: '/activity', label: 'activity', icon: SVG.tabbar_activity_25, activeIcon: SVG.tabbar_activity_active_25 },
+  { name: '/activity', label: 'activity.title', icon: SVG.tabbar_activity_25, activeIcon: SVG.tabbar_activity_active_25 },
   { name: '/search', label: 'search' },
   { name: '/deposit', label: 'deposit', icon: SVG.tabbar_deposit_25, activeIcon: SVG.tabbar_deposit_active_25 },
   { name: '/profile', label: 'profile', icon: SVG.tabbar_profile_25, activeIcon: SVG.tabbar_profile_active_25 },

@@ -18,5 +18,16 @@
     "ADVENTURE": "冒险",
     "THREE_D": "3D",
     "POPULAR": "热门"
-  }
+  },
+  "list": {
+    "noMore": "没有更多了",
+    "loadMore": "加载更多",
+    "noRecord": "暂无记录"
+  },
+  "activity": {
+    "title": "活动",
+    "events": "活动",
+    "unclaimed": "未领取"
+  },
+  "deposit": "充值"
 }
