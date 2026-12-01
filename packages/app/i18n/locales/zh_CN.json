@@ -1,0 +1,22 @@
+{
+  "greeting": "你好",
+  "welcome": "欢迎使用本应用",
+  "home": "首页",
+  "search": "搜索",
+  "add": "发布",
+  "favorites": "收藏",
+  "profile": "我的",
+  "hint": {
+    "invalidUsername": "请输入正确的用户名",
+    "invalidPassword": "请输入正确的密码"
+  },
+  "sort": {
+    "ACTION": "动作",
+    "JUMPING": "跳跃",
+    "SHOOTING": "射击",
+    "STRATEGY": "策略",
+    "ADVENTURE": "冒险",
+    "THREE_D": "3D",
+    "POPULAR": "热门"
+  }
+}

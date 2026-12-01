@@ -1,0 +1,22 @@
+{
+  "greeting": "Hello",
+  "welcome": "Welcome to the app",
+  "home": "Home",
+  "search": "Search",
+  "add": "Add",
+  "favorites": "Favorites",
+  "profile": "Profile",
+  "hint": {
+    "invalidUsername": "Please enter a valid username",
+    "invalidPassword": "Please enter a valid password"
+  },
+  "sort": {
+    "ACTION": "Action",
+    "JUMPING": "Jumping",
+    "SHOOTING": "Shooting",
+    "STRATEGY": "Strategy",
+    "ADVENTURE": "Adventure",
+    "THREE_D": "3D",
+    "POPULAR": "Popular"
+  }
+}
